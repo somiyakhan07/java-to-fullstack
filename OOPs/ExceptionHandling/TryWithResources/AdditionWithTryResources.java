@@ -35,3 +35,9 @@ public class AdditionWithTryResources {
     }
 
 }
+
+/*
+Enter num1: 4
+Enter num2: 4
+4+4 = 8
+*/
