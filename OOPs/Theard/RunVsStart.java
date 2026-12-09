@@ -35,7 +35,7 @@ Explanation:
 4. new OtherThread(); - Create new object of OtherThread
 5. t1.run() – Called run() directly like a normal method.
 6. t2.start() – Started a new thread, which executes run().
-
+7. Important: run() does not create a new thread, but start() does.
 O/P- 
 In MyThread Class
 In OtherThread Class
