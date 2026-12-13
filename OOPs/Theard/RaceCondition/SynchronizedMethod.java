@@ -12,8 +12,6 @@
 //
 // Expected Result: 2000
 
-// Q4 — Prevent Race Condition Using Synchronized Method
-
 class Counter {
     int count = 0; // Shared variable accessed by both threads
 
