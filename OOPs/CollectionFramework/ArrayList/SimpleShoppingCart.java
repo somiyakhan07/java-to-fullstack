@@ -1,3 +1,4 @@
+package ArrayList;
 // Q — Simple Shopping Cart
 // Create an ArrayList of String.
 // Add 5 products.

@@ -1,3 +1,4 @@
+package ArrayList;
 // Q — Search an Element
 // Create an ArrayList of String.
 // Add 5 fruits.
