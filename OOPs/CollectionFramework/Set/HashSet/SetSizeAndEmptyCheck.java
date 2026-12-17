@@ -1,3 +1,4 @@
+package HashSet;
 // Q — Set Size and Empty Check
 // Create a HashSet of Integer.
 // Add 5 numbers.

@@ -1,3 +1,4 @@
+package HashSet;
 // Q — Search an Element
 // Create a HashSet of String.
 // Add 5 fruits.

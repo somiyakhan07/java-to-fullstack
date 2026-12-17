@@ -1,3 +1,4 @@
+package HashSet;
 // Q — Remove Duplicates
 // Create an ArrayList of Integer.
 // Add some duplicate numbers.

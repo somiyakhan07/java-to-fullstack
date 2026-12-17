@@ -1,3 +1,4 @@
+package HashSet;
 // Q — Basic HashSet
 // Create a HashSet of Integer.
 // Add 5 numbers.

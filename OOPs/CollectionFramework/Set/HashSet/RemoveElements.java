@@ -1,3 +1,4 @@
+package HashSet;
 // Q — Remove Elements
 // Create a HashSet of String.
 // Add 5 names.
