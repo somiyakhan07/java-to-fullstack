@@ -2,13 +2,7 @@
 //
 // Create an ArrayList of 10 integers.
 // Use Stream API to filter and print only even numbers.
-// Use filter() and forEach().
-
-// Q1 — Filter Even Numbers
-//
-// Create an ArrayList of 10 integers.
-// Use Stream API to filter and print only even numbers.
-// Use filter() and forEach().
+// Use filter() and forEach()
 
 import java.util.List;
 import java.util.ArrayList;
